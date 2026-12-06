@@ -3973,7 +3973,7 @@
                 const aceptacionPct = v.ofertasTR > 0 ? (v.aceptadasTR / v.ofertasTR) * 100 : 0;
                 const efectividadTRPct = v.aceptadasTR > 0 ? (v.activadasTR / v.aceptadasTR) * 100 : 0;
                 const efectSavPct = v.visitasOfTotal > 0 ? (v.cantidadTotal / v.visitasOfTotal) * 100 : 0;
-                const comision = (v.activadasTR * 3000) + (v.ventaTotal * 0.004) + (v.montoDerivados * 0.002) + (v.cdp * 500);
+                const comision = (v.activadasTR * 3750) + ((v.ventaTotal - v.montoDerivados) * 0.008) + (v.montoDerivados * 0.003) + (v.cdp * 3750);
                 return { ...v, supervisorText, aceptacionPct, efectividadTRPct, efectSavPct, comision };
             });
         }
